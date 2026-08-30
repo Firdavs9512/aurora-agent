@@ -1,3 +1,5 @@
+
+
 # Aurora Agent
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -28,7 +30,7 @@ Aurora Agent is an interactive command-line shell application with integrated AI
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/aurora-agent.git
+   git clone https://github.com/Firdavs9512/aurora-agent.git
    cd aurora-agent
    ```
 
